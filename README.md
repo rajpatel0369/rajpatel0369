@@ -1,7 +1,7 @@
 <h1 align="center">Hey, I'm Raj Patel 👋</h1>
 
 <p align="center">
-  <b>Full-Stack Engineer building AI-powered products</b><br/>
+  <b>Full-Stack Engineer</b><br/>
   Mumbai, India 🇮🇳
 </p>
 
@@ -9,13 +9,11 @@
 
 ## 👨‍💻 About Me
 
-Full-stack engineer specializing in AI-native products — document intelligence platforms, semantic search engines, data extraction pipelines, and conversational interfaces.
+Full-stack engineer specializing in AI-native products - document intelligence platforms, semantic search engines, data extraction pipelines, and conversational interfaces.
 
-I work across the stack — crafting responsive frontends with React & Next.js, building backend logic with PostgreSQL & Drizzle ORM, and shipping intelligent systems with LLMs (Gemini, Claude, OpenAI) and vector embeddings.
+I work across the stack crafting responsive frontends with React & Next.js, building backend logic with PostgreSQL & Drizzle ORM, and shipping intelligent systems with LLMs (Gemini, Claude, OpenAI) and vector embeddings.
 
-I think carefully about where LLMs belong in a system and where deterministic code should take over. That principle has shaped every AI product I've built.
-
-Currently at **Apex36 Technologies**, Mumbai — a bootstrapped AI SaaS company where I've shipped production systems from day one.
+Currently at **Apex36 Technologies**, Mumbai- a bootstrapped AI SaaS company where I've shipped production systems from day one.
 
 ---
 
@@ -66,7 +64,7 @@ Currently at **Apex36 Technologies**, Mumbai — a bootstrapped AI SaaS company 
   <img src="https://img.shields.io/badge/Vector_Embeddings-FF6B6B?style=for-the-badge&logoColor=white" />
 </p>
 
-### 🔐 Auth & Payments
+### 🔐 Auth
 
 <p align="left">
   <img src="https://img.shields.io/badge/Supabase_Auth-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
@@ -77,15 +75,13 @@ Currently at **Apex36 Technologies**, Mumbai — a bootstrapped AI SaaS company 
 
 <p align="left">
   <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Zustand-443E38?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logoColor=white" />
 </p>
 
 ### 📊 Analytics & Tooling
 
 <p align="left">
-  <img src="https://img.shields.io/badge/PostHog-F54E00?style=for-the-badge&logo=posthog&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostMan-F54E00?style=for-the-badge&logo=postman&logoColor=white" />
   <img src="https://img.shields.io/badge/Mixpanel-7856FF?style=for-the-badge&logoColor=white" />
   <img src="https://skillicons.dev/icons?i=git" title="Git" />
   <img src="https://skillicons.dev/icons?i=figma" title="Figma" />
@@ -102,7 +98,6 @@ Currently at **Apex36 Technologies**, Mumbai — a bootstrapped AI SaaS company 
 ## 🔭 What I'm Currently Exploring
 
 - Advanced RAG architectures & multi-agent systems
-- AI-powered SaaS product design
 - LLM evaluation & output reliability
 - Full-stack architecture patterns at scale
 
